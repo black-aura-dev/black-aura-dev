@@ -15,7 +15,7 @@ An independent global app & game development studio dedicated to crafting creati
 ### 🛠️ Tech & Stack
 - **Platform:** Android (Global Distribution)
 - **Languages:** Kotlin, C#, C++, Python, Java
-- **Focus:** Cross-Culture UI/UX Design, Mobile App & Game Architecture, AI-Powered Tools
+- **Focus:** Jetpack Compose, Avalonia UI, Cross-Culture UI/UX Design, Mobile App & Game Architecture, AI-Powered Tools
 
 ---
 
