@@ -21,4 +21,4 @@ An independent solo developer studio dedicated to building creative, lightweight
 ### 📬 User Support & Feedback
 For app or game feedback, bug reports, or user support:
 - **Email:** masumsikder0072@gmail.com
-- **GitHub:** https://github.com
+- **GitHub:** https://github.com/black-aura-dev
